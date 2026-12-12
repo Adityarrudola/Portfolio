@@ -15,25 +15,35 @@ export default function About() {
       <section className="about-text">
 
         <p>
-          I am a DevOps Engineer with a Master's in Computer Applications from
-          Jaypee Institute of Information Technology. I build cloud
-          infrastructure on AWS and GCP that is secure, reproducible and
-          cheaper to run.
+          I'm a DevOps Engineer who builds cloud infrastructure on AWS and GCP
+          that is secure, reproducible and cheaper to run. I hold a Master's in
+          Computer Applications from Jaypee Institute of Information Technology.
         </p>
 
         <p>
-          At work I have consolidated a multi-region AWS setup, which cut API
-          latency from about 4 s to under 150 ms. I have also moved workloads to
-          ECS Fargate and reduced cloud bills by 35–60%. I built a GCP platform
-          from 18 reusable Terraform modules, with disaster recovery,
-          digest-based image promotion and policy-checked Terraform delivery.
+          In my current role, I brought a service split across two AWS regions
+          into one, cutting API response times from about 4 seconds to under
+          150 ms. I moved container workloads to ECS Fargate and have cut cloud
+          bills by 35–60% across products and clients. I also built a GCP
+          platform from 18 reusable Terraform modules, with a standby region
+          for disaster recovery and policy checks on every infrastructure
+          change.
         </p>
 
         <p>
-          Outside work I build Kubernetes platforms with Istio, Argo CD GitOps
-          and Prometheus/Grafana observability. I also build zero-trust systems
-          on AWS. I care about reliability, cost and security being designed in
-          from the start.
+          In my own projects, I go deeper into platform engineering. I've built
+          a microservices platform on Kubernetes with Istio mTLS and GitOps
+          delivery through Argo CD, and a self-hosted AIOps platform that
+          detects anomalies in Prometheus and Loki data with machine learning
+          and opens incidents automatically. I've also built a zero-trust file
+          vault on AWS with short-lived credentials and KMS encryption, and
+          CI/CD pipelines on Jenkins and GitHub Actions that deploy to AWS EKS
+          and Azure.
+        </p>
+
+        <p>
+          Across all of it, I design for reliability, cost and security from
+          the start rather than bolting them on later.
         </p>
 
       </section>
@@ -85,10 +95,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Cloud Architecture</h4>
               <p className="service-item-text">
-                Designing cloud-native systems on AWS (ECS Fargate, EC2, RDS,
-                Lambda, S3, KMS, Route 53) and GCP (Cloud Run, Cloud SQL,
-                Cloud Armor, global load balancing), with multi-region
-                disaster recovery and cost optimization.
+                Cloud-native systems on AWS (ECS Fargate, EC2, RDS, Lambda,
+                S3, Route 53) and GCP (Cloud Run, Cloud SQL, Cloud Armor), with
+                multi-region disaster recovery and a constant eye on cost.
               </p>
             </div>
           </li>
@@ -108,9 +117,8 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Linux & Networking</h4>
               <p className="service-item-text">
-                Running Linux servers and NGINX, and designing VPC networking:
-                subnets, routing, DNS, security groups, firewalls and load
-                balancers.
+                Linux servers and NGINX, plus VPC design: subnets, routing,
+                DNS, security groups, firewalls and load balancers.
               </p>
             </div>
           </li>
@@ -130,9 +138,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Containerization</h4>
               <p className="service-item-text">
-                Building small, secure Docker images with multi-stage builds,
-                scanning them with Trivy, and promoting them by digest from
-                dev to staging to prod.
+                Small, secure Docker images built in multiple stages, scanned
+                with Trivy and promoted by digest, so the image tested in
+                staging is exactly the one that ships.
               </p>
             </div>
           </li>
@@ -152,9 +160,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Kubernetes Orchestration</h4>
               <p className="service-item-text">
-                Running workloads on Kubernetes with Helm and Istio
-                (mTLS, traffic routing), StatefulSets for databases, and
-                GitOps delivery with Argo CD.
+                Kubernetes workloads packaged with Helm, secured with Istio
+                mTLS, backed by StatefulSet databases and delivered through
+                Argo CD GitOps.
               </p>
             </div>
           </li>
@@ -174,9 +182,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Infrastructure as Code</h4>
               <p className="service-item-text">
-                Reusable Terraform modules and HashiCorp Packer AMI pipelines,
-                with PR checks (TFLint, Trivy, Conftest/OPA), gated applies
-                and daily drift detection.
+                Reusable Terraform modules and Packer AMI pipelines, with
+                TFLint, Trivy and Conftest checks on every pull request,
+                approved applies and daily drift detection.
               </p>
             </div>
           </li>
@@ -196,9 +204,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">CI/CD Automation</h4>
               <p className="service-item-text">
-                Pipelines in GitHub Actions, Jenkins and Cloud Build that build,
-                scan and deploy on every merge, with approval gates and
-                secrets kept out of code.
+                Pipelines in GitHub Actions, Jenkins and Cloud Build that
+                build, scan and deploy on every merge, with approval gates and
+                no secrets in code.
               </p>
             </div>
           </li>
@@ -218,9 +226,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Monitoring & Observability</h4>
               <p className="service-item-text">
-                Metrics and alerting with Prometheus, Grafana, Kiali
-                and Alertmanager, with Slack alerts for CPU, memory,
-                restarts and failures.
+                Prometheus, Grafana, Kiali and Alertmanager, with Slack alerts
+                on CPU, memory, restarts and failures, plus ML-based anomaly
+                detection in my AIOps project.
               </p>
             </div>
           </li>
@@ -240,9 +248,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Cloud Security</h4>
               <p className="service-item-text">
-                Least-privilege IAM, KMS encryption, Secrets Manager,
+                Least-privilege IAM, KMS encryption, managed secrets,
                 short-lived STS credentials, Cloud Armor and CloudTrail
-                auditing, following zero-trust principles.
+                auditing, built on zero-trust principles.
               </p>
             </div>
           </li>

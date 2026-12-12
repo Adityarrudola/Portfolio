@@ -6,7 +6,7 @@ const projects = [
   {
     title: "AIOps Observability Platform",
     image: "/project-logo/aiops.png",
-    summary: "Self-hosted AIOps platform with ML anomaly detection, root-cause analysis, forecasting and automatic incidents over Prometheus, Loki and Grafana, plus a chaos lab.",
+    summary: "Self-hosted AIOps platform that uses machine learning to detect anomalies in Prometheus and Loki data, find root causes and open incidents automatically, with a chaos lab for testing.",
     tech: ["aiops", "prometheus", "loki", "grafana", "machine-learning", "chaos-engineering"],
     github: "https://github.com/Adityarrudola/aiops-observability-platform",
   },
@@ -14,7 +14,7 @@ const projects = [
   {
     title: "Microservices Platform on Kubernetes",
     image: "/project-logo/k8s-istio.png",
-    summary: "Four FastAPI microservices on Kubernetes, each with its own PostgreSQL StatefulSet, Istio mTLS, Jenkins + Argo CD GitOps with Helm, and Prometheus/Grafana/Kiali with Slack alerts.",
+    summary: "Four FastAPI services on Kubernetes, each with its own PostgreSQL database, secured with Istio mTLS and deployed through Jenkins, Helm and Argo CD.",
     tech: ["kubernetes", "istio", "argocd", "helm", "jenkins", "fastapi", "prometheus", "grafana"],
     github: "https://github.com/Adityarrudola/microservices-platform-k8s-istio-argocd-helm",
   },
@@ -23,7 +23,7 @@ const projects = [
     title: "Jenkins CI/CD with Docker-in-Docker",
     image: "/project-logo/jenkins-dind.png",
     fit: "contain",
-    summary: "Containerized Jenkins CI/CD using Docker-in-Docker with Azure deployment (ACR + ACI), focused on CI isolation and end-to-end automation from build to production.",
+    summary: "Jenkins running in Docker-in-Docker builds each change in isolation, pushes the image to Azure Container Registry and deploys it to Azure Container Instances.",
     tech: ["jenkins", "docker", "dind", "azure", "acr", "aci", "react"],
     github: "https://github.com/Adityarrudola/reactapp-jenkins-cicd",
   },
@@ -31,14 +31,14 @@ const projects = [
   {
     title: "3-Tier NotesVault on Kubernetes",
     image: "/project-logo/notesvault.png",
-    summary: "Full-stack 3-tier notes app on Kubernetes demonstrating containerization, service communication, ingress routing and persistent MongoDB storage.",
+    summary: "Three-tier notes app on Kubernetes with ingress routing, service-to-service communication and persistent MongoDB storage.",
     tech: ["kubernetes", "docker", "ingress", "mongodb", "3-tier"],
     github: "https://github.com/Adityarrudola/3tier-k8s-notesvault",
   },
 
   {
     title: "Azure Hub-Spoke DevOps Infrastructure",
-    summary: "Automated Hub–Spoke microservices architecture on Azure using Terraform, Jenkins, Ansible, and Docker with CI/CD pipelines and secure infrastructure provisioning.",
+    summary: "Hub-and-spoke network on Azure provisioned with Terraform and configured with Ansible, with Jenkins deploying the Dockerized microservices.",
     tech: ["terraform", "azure", "jenkins", "ansible", "docker", "nginx", "microservices", "iac"],
     github: "https://github.com/Adityarrudola/ansible-terraform-hubspoke",
     image: "/project-logo/hubspoke.png",
@@ -46,7 +46,7 @@ const projects = [
 
   {
     title: "DevOps Workflow (EKS + GitOps)",
-    summary: "Automated DevOps pipeline deploying containerized applications on AWS EKS using Docker, Helm, GitHub Actions and ArgoCD with GitOps-based Kubernetes deployments.",
+    summary: "GitHub Actions builds the images and Argo CD deploys them to AWS EKS with Helm, so the cluster always matches Git.",
     tech: ["aws", "docker", "kubernetes", "eks", "helm", "argocd", "github-actions", "gitops"],
     github: "https://github.com/Adityarrudola/devops-workflow",
     image: "/project-logo/devopsified.png",
@@ -54,7 +54,7 @@ const projects = [
 
   {
     title: "CI/CD Pipeline with Jenkins",
-    summary: "Secure CI/CD workflow using Jenkins, Docker and Azure to automate container builds, registry pushes and cloud deployment with pipeline approvals and notifications.",
+    summary: "Jenkins pipeline that builds Docker images, pushes them to a registry and deploys to Azure, with approval gates and notifications.",
     tech: ["jenkins", "docker", "azure", "devops", "ci-cd", "dockerhub", "automation"],
     github: "https://github.com/Adityarrudola/cicd-Jenkins",
     image: "/project-logo/jenkins.png",
@@ -62,7 +62,7 @@ const projects = [
 
   {
     title: "Azure App Service CI/CD Deployment",
-    summary: "Node.js application deployed on Azure App Service with GitHub Actions CI/CD, autoscaling, HTTPS enforcement and monitoring using Application Insights.",
+    summary: "Node.js app on Azure App Service, deployed by GitHub Actions, with autoscaling, enforced HTTPS and Application Insights monitoring.",
     tech: ["azure", "nodejs", "github-actions", "application-insights", "devops", "express"],
     github: "https://github.com/Adityarrudola/node-app-service",
     image: "/project-logo/appservice.png",
@@ -70,15 +70,15 @@ const projects = [
 
   {
     title: "Secure File Vault",
-    summary: "Zero-trust cloud storage solution demonstrating secure file storage and sharing using AWS services including Cognito authentication, KMS encryption and IAM policies.",
+    summary: "Zero-trust file vault on AWS: Cognito MFA sign-in, short-lived credentials, per-department S3 access and KMS encryption, audited with CloudTrail.",
     tech: ["aws", "cognito", "iam", "s3", "kms", "amplify", "cloudtrail", "security"],
     github: "https://github.com/Adityarrudola/Secure-File-Vault",
     image: "/project-logo/filevault.png",
   },
 
   {
-    title: "Expora - Virtual Travel Companion",
-    summary: "Cloud-native virtual travel platform offering immersive 360° destination tours built with React and deployed using AWS serverless architecture.",
+    title: "Expora: Virtual Travel Companion",
+    summary: "Virtual travel app with 360° destination tours, built in React on a serverless AWS backend (Lambda, API Gateway, DynamoDB).",
     tech: ["aws", "react", "lambda", "api-gateway", "dynamodb", "s3", "ec2", "route53"],
     github: "https://github.com/Adityarrudola/Expora-VirtualTravelCompanion",
     image: "/project-logo/expora.png",
@@ -173,7 +173,7 @@ export default function Portfolio() {
                     lineHeight: '1.4',
                     marginBottom: '12px',
                     display: '-webkit-box',
-                    WebkitLineClamp: '2', // Limits text to 2 lines
+                    WebkitLineClamp: '3', // Limits text to 3 lines
                     WebkitBoxOrient: 'vertical',
                     overflow: 'hidden'
                   }}>
