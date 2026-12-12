@@ -38,19 +38,19 @@ export default function Sidebar() {
             <div className="contact-info">
               <p className="contact-title">Email</p>
               <a
-                href="mailto:contact@adityarudola.com"
+                href="mailto:adityarrudola@gmail.com"
                 target="_blank"
                 className="contact-link"
                 style={{ fontSize: "13px" }}
               >
-                contact@adityarudola.com
+                adityarrudola@gmail.com
               </a>
             </div>
           </li>
 
           <li className="contact-item">
             <div className="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+              <ion-icon name="call-outline"></ion-icon>
             </div>
             <div className="contact-info">
               <p className="contact-title">Phone</p>
@@ -74,6 +74,11 @@ export default function Sidebar() {
         <div className="separator"></div>
 
         <ul className="social-list">
+          <li className="social-item">
+            <a href="/files/AdityaRudola_Resume.pdf" target="_blank" rel="noopener noreferrer" className="social-link" title="Resume (PDF)">
+              <ion-icon name="document-text-outline"></ion-icon>
+            </a>
+          </li>
           <li className="social-item">
             <a href="https://www.linkedin.com/in/aditya-rudola-11a950237" target="_blank" className="social-link">
               <ion-icon name="logo-linkedin"></ion-icon>

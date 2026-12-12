@@ -5,6 +5,7 @@ import Navbar from "./components/Navbar";
 import About from "./components/About";
 import Resume from "./components/Resume";
 import Portfolio from "./components/Portfolio";
+import StatusBar from "./components/StatusBar";
 
 export default function App() {
   const [activePage, setActivePage] = useState("about");
@@ -18,6 +19,7 @@ export default function App() {
         {activePage === "resume" && <Resume />}
         {activePage === "portfolio" && <Portfolio/>}
       </div>
+      <StatusBar activePage={activePage} />
     </main>
   );
 }

@@ -1,4 +1,5 @@
 import React from "react";
+import Prompt from "./Prompt";
 
 const projects = [
 
@@ -89,6 +90,7 @@ export default function Portfolio() {
   return (
     <article className="portfolio active" style={{ paddingBottom: "50px" }}>
       <header>
+        <Prompt cmd="ls ~/projects" />
         <h2 className="h2 article-title" style={{ marginBottom: "30px" }}>Portfolio</h2>
       </header>
 
@@ -117,7 +119,7 @@ export default function Portfolio() {
                   overflow: 'hidden',
                   margin: 0,
                   aspectRatio: '16 / 9', // Forces all images to the same shape
-                  background: '#202022'
+                  background: '#0d110f'
                 }}>
                   <div className="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -145,7 +147,7 @@ export default function Portfolio() {
                       padding: '20px',
                       textAlign: 'center',
                       background: 'linear-gradient(135deg, #2b2b2c 0%, #1e1e1f 100%)',
-                      color: '#ffdb70',
+                      color: 'var(--term-green)',
                       fontWeight: '600',
                       fontSize: '1.1rem'
                     }}>
@@ -181,14 +183,7 @@ export default function Portfolio() {
                   {/* 3. Tech Stack Tags */}
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
                     {project.tech.map((tag, i) => (
-                      <span key={i} style={{ 
-                        fontSize: '0.7rem', 
-                        background: 'rgba(255, 219, 112, 0.1)', 
-                        padding: '2px 8px', 
-                        borderRadius: '4px', 
-                        color: '#ffdb70',
-                        border: '1px solid rgba(255, 219, 112, 0.2)'
-                      }}>
+                      <span key={i} className="project-tag">
                         {tag}
                       </span>
                     ))}

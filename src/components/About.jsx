@@ -1,4 +1,5 @@
 import React from "react";
+import Prompt from "./Prompt";
 
 export default function About() {
   return (
@@ -6,6 +7,7 @@ export default function About() {
 
       {/* Header */}
       <header>
+        <Prompt cmd="whoami" />
         <h2 className="h2 article-title">About me</h2>
       </header>
 
@@ -36,6 +38,30 @@ export default function About() {
 
       </section>
 
+
+      {/* neofetch */}
+      <Prompt cmd="neofetch" cursor />
+      <div className="neofetch">
+        <pre>{`      .--.
+     |o_o |
+     |:_/ |
+    //   \\ \\
+   (|     | )
+  /'\\_   _/\\'\\
+  \\___)=(___/`}</pre>
+        <div>
+          <div className="head">aditya@devops</div>
+          <div className="rule">-------------</div>
+          <div><span className="k">Role</span>: DevOps Engineer @ Quokka Labs</div>
+          <div><span className="k">Cloud</span>: AWS, GCP, Azure</div>
+          <div><span className="k">IaC</span>: Terraform, Packer, Ansible</div>
+          <div><span className="k">CI/CD</span>: GitHub Actions, Jenkins, Cloud Build, Argo CD</div>
+          <div><span className="k">Containers</span>: Docker, Kubernetes, Helm, Istio</div>
+          <div><span className="k">Security</span>: Trivy, TFLint, Conftest (OPA)</div>
+          <div><span className="k">Observability</span>: Prometheus, Grafana, Loki</div>
+          <div><span className="k">Shell</span>: Linux, NGINX, Python, Node.js</div>
+        </div>
+      </div>
 
       {/* Core Expertise */}
       <section className="service">

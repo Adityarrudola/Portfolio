@@ -1,12 +1,19 @@
 import React from "react";
+import Prompt from "./Prompt";
 
 export default function Resume() {
   return (
     <article className="resume active">
       {/* Header */}
       <header>
+        <Prompt cmd="cat resume.md" />
         <h2 className="h2 article-title">Resume</h2>
       </header>
+
+      <a className="download-btn" href="/files/AdityaRudola_Resume.pdf" download>
+        <span className="dl-prompt">$</span> curl -O resume.pdf
+        <ion-icon name="download-outline"></ion-icon>
+      </a>
 
       {/* Education & Certifications */}
       <section className="timeline">
@@ -74,7 +81,7 @@ export default function Resume() {
           {/* Quokka Labs */}
 
           <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">DevOps Engineer</h4>
+            <h4 className="h4 timeline-item-title">DevOps Engineer <span className="head-badge">HEAD → main</span></h4>
             <p className="timeline-text">Quokka Labs · Noida (Hybrid)</p>
             <span>Jan 2026 — Present</span>
 
@@ -141,27 +148,6 @@ export default function Resume() {
             </p>
           </li>
 
-
-          {/* Entab */}
-
-          <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">
-              Software Development Intern
-            </h4>
-            <p className="timeline-text">Entab Infotech</p>
-            <span>Aug 2023 — Oct 2023</span>
-
-            <p className="timeline-text" style={{ marginTop: "10px" }}>
-              • Developed application modules using ASP.NET Core, C#, and MS-SQL
-              for enterprise education management systems.
-              <br />
-              • Built responsive interfaces using ASP.NET Web Forms and JavaScript
-              with both client-side and server-side validation.
-              <br />
-              • Implemented secure CRUD operations and stored procedures for
-              efficient database interactions.
-            </p>
-          </li>
 
         </ol>
       </section>

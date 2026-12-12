@@ -17,7 +17,7 @@ export default function Navbar({ activePage, setActivePage }) {
                 window.scrollTo(0, 0);
               }}
             >
-              {page.charAt(0).toUpperCase() + page.slice(1)}
+              {`~/${page === "portfolio" ? "projects" : page}`}
             </button>
           </li>
         ))}
