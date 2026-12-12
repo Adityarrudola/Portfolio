@@ -4,7 +4,7 @@ const projects = [
 
   {
     title: "AIOps Observability Platform",
-    image: "/project-logo/aiops.svg",
+    image: "/project-logo/aiops.png",
     summary: "Self-hosted AIOps platform with ML anomaly detection, root-cause analysis, forecasting and automatic incidents over Prometheus, Loki and Grafana, plus a chaos lab.",
     tech: ["aiops", "prometheus", "loki", "grafana", "machine-learning", "chaos-engineering"],
     github: "https://github.com/Adityarrudola/aiops-observability-platform",
@@ -12,7 +12,7 @@ const projects = [
 
   {
     title: "Microservices Platform on Kubernetes",
-    image: "/project-logo/k8s-istio.svg",
+    image: "/project-logo/k8s-istio.png",
     summary: "Four FastAPI microservices on Kubernetes, each with its own PostgreSQL StatefulSet, Istio mTLS, Jenkins + Argo CD GitOps with Helm, and Prometheus/Grafana/Kiali with Slack alerts.",
     tech: ["kubernetes", "istio", "argocd", "helm", "jenkins", "fastapi", "prometheus", "grafana"],
     github: "https://github.com/Adityarrudola/microservices-platform-k8s-istio-argocd-helm",
@@ -20,7 +20,8 @@ const projects = [
 
   {
     title: "Jenkins CI/CD with Docker-in-Docker",
-    image: "/project-logo/jenkins-dind.svg",
+    image: "/project-logo/jenkins-dind.png",
+    fit: "contain",
     summary: "Containerized Jenkins CI/CD using Docker-in-Docker with Azure deployment (ACR + ACI), focused on CI isolation and end-to-end automation from build to production.",
     tech: ["jenkins", "docker", "dind", "azure", "acr", "aci", "react"],
     github: "https://github.com/Adityarrudola/reactapp-jenkins-cicd",
@@ -28,7 +29,7 @@ const projects = [
 
   {
     title: "3-Tier NotesVault on Kubernetes",
-    image: "/project-logo/notesvault.svg",
+    image: "/project-logo/notesvault.png",
     summary: "Full-stack 3-tier notes app on Kubernetes demonstrating containerization, service communication, ingress routing and persistent MongoDB storage.",
     tech: ["kubernetes", "docker", "ingress", "mongodb", "3-tier"],
     github: "https://github.com/Adityarrudola/3tier-k8s-notesvault",
@@ -130,7 +131,7 @@ export default function Portfolio() {
                       style={{
                         width: '100%',
                         height: '100%',
-                        objectFit: 'cover', // Crops the image to fill the 16:9 box without stretching
+                        objectFit: project.fit || 'cover', // Crops the image to fill the 16:9 box without stretching
                         display: 'block'
                       }}
                     />
