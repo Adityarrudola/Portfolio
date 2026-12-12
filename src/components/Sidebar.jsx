@@ -18,7 +18,7 @@ export default function Sidebar() {
           <h1 className="name" title="Aditya Rudola">
             Aditya Rudola
           </h1>
-          <p className="title">Cloud | DevOps</p>
+          <p className="title">DevOps Engineer</p>
         </div>
 
         <button className="info_more-btn" onClick={() => setOpen(!open)}>

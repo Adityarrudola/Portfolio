@@ -61,7 +61,6 @@ export default function Resume() {
       </section>
 
       {/* Experience */}
-      {/* Experience */}
       <section className="timeline">
         <div className="title-wrapper">
           <div className="icon-box">
@@ -75,22 +74,52 @@ export default function Resume() {
           {/* Quokka Labs */}
 
           <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">DevOps Engineer Intern</h4>
-            <p className="timeline-text">Quokka Labs</p>
+            <h4 className="h4 timeline-item-title">DevOps Engineer</h4>
+            <p className="timeline-text">Quokka Labs · Noida (Hybrid)</p>
             <span>Jan 2026 — Present</span>
 
             <p className="timeline-text" style={{ marginTop: "10px" }}>
-              • Designed and implemented CI/CD pipelines using Jenkins and GitHub
-              for automated build, testing, and deployment workflows.
+              <strong>LangProtect (in-house product)</strong>
               <br />
-              • Containerized applications using Docker and deployed workloads on
-              cloud infrastructure across AWS and Azure environments.
+              • Consolidated services split across AWS Mumbai and Singapore into
+              ap-southeast-1, cutting backend API response time from ~4,000 ms to
+              120–150 ms.
               <br />
-              • Automated infrastructure provisioning using Terraform and managed
-              environment configurations for scalable deployments.
+              • Moved containerized workloads from EC2 to ECS Fargate (CodeBuild,
+              ECR, Secrets Manager) and migrated RDS cross-region by promoting a
+              read replica.
               <br />
-              • Integrated monitoring and logging solutions to improve system
-              observability and reliability.
+              • Cut monthly cloud cost by 60% (INR 1.2 lakh to INR 48K) by moving a
+              steady, compute-heavy Fargate service to an on-prem server.
+              <br />
+              • Built AMI release pipelines with HashiCorp Packer, baking the Python
+              app into versioned AMIs with PyArmor obfuscation.
+              <br />
+              • Designed a Terraform stack, shipped with each AMI release, that
+              provisions the full infrastructure in customers' own cloud accounts.
+            </p>
+
+            <p className="timeline-text" style={{ marginTop: "10px" }}>
+              <strong>Amy (client project, GCP)</strong>
+              <br />
+              • Built the platform from 18 reusable Terraform modules: Cloud Run
+              behind a global load balancer with Cloud Armor, Cloud SQL,
+              Memorystore, KMS, Secret Manager, Cloud Storage and per-service IAM.
+              <br />
+              • Set up a standby region and disaster recovery for production.
+              <br />
+              • Promoted Docker images by digest from dev to staging to prod.
+              <br />
+              • Secured Terraform delivery with Cloud Build PR checks (TFLint,
+              Trivy, Conftest), manual apply approval and daily drift detection
+              with Pub/Sub alerts.
+            </p>
+
+            <p className="timeline-text" style={{ marginTop: "10px" }}>
+              <strong>Other client work</strong>
+              <br />
+              • Audited a client's AWS account and removed idle resources, cutting
+              the monthly bill by ~35% ($1,500 to $980).
             </p>
           </li>
 
@@ -98,19 +127,17 @@ export default function Resume() {
           {/* Seldom Labs */}
 
           <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">Cloud Engineer Intern</h4>
-            <p className="timeline-text">Seldom Labs</p>
-            <span>May 2025 — July 2025</span>
+            <h4 className="h4 timeline-item-title">Cloud Engineer</h4>
+            <p className="timeline-text">Seldom Labs · Remote</p>
+            <span>Feb 2025 — Dec 2025</span>
 
             <p className="timeline-text" style={{ marginTop: "10px" }}>
-              • Designed cloud-native architectures on AWS using services like EC2,
-              S3, IAM, Route 53, and Lambda.
+              • Wrote reusable Terraform modules for AWS environments (VPCs,
+              subnets, security groups, API Gateway and Lambda), hosting apps on
+              EC2 and Lambda with S3, Route 53 and IAM.
               <br />
-              • Developed Terraform modules to automate infrastructure provisioning
-              including VPC networks, security groups, and API Gateway.
-              <br />
-              • Implemented CI/CD pipelines using GitHub Actions for automated
-              Docker builds and cloud deployments.
+              • Built GitHub Actions pipelines that build Docker images and deploy
+              them automatically on every merge, removing manual deployments.
             </p>
           </li>
 

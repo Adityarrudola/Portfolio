@@ -13,27 +13,25 @@ export default function About() {
       <section className="about-text">
 
         <p>
-          I am a Cloud and DevOps Engineer currently pursuing a Master’s in
-          Computer Applications at Jaypee Institute of Information Technology.
-          I focus on building scalable, secure, and production-ready cloud
-          systems using modern DevOps practices and cloud-native architectures.
+          I am a DevOps Engineer at Quokka Labs, and I am finishing a Master's in
+          Computer Applications at Jaypee Institute of Information Technology. I
+          build cloud infrastructure on AWS and GCP that is secure, reproducible
+          and cheaper to run.
         </p>
 
         <p>
-          My experience includes designing infrastructure on AWS and Azure,
-          automating environments with Terraform and Ansible, and implementing
-          CI/CD pipelines using Jenkins, GitHub Actions, and GitOps workflows.
-          I enjoy working across the full lifecycle of systems—from development
-          and containerization with Docker to orchestration using Kubernetes
-          and automated cloud deployments.
+          At work I have consolidated a multi-region AWS setup, which cut API
+          latency from about 4 s to under 150 ms. I have also moved workloads to
+          ECS Fargate and reduced cloud bills by 35–60%. I built a GCP platform
+          from 18 reusable Terraform modules, with disaster recovery,
+          digest-based image promotion and policy-checked Terraform delivery.
         </p>
 
         <p>
-          Through various DevOps and cloud projects, I have implemented
-          infrastructure automation, Kubernetes-based deployments, container
-          pipelines, monitoring systems, and secure backend services. I am
-          passionate about improving system reliability, scalability, and
-          operational visibility through well-designed DevOps workflows.
+          Outside work I build Kubernetes platforms with Istio, Argo CD GitOps
+          and Prometheus/Grafana observability. I also build zero-trust systems
+          on AWS. I care about reliability, cost and security being designed in
+          from the start.
         </p>
 
       </section>
@@ -61,11 +59,10 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Cloud Architecture</h4>
               <p className="service-item-text">
-                Designing scalable cloud-native architectures using AWS
-                and Azure services including EC2, S3, IAM, Lambda,
-                API Gateway, DynamoDB, VPC, Route53, Azure App Service,
-                Azure Container Instances, and secure networking
-                configurations.
+                Designing cloud-native architectures on AWS (ECS Fargate,
+                EC2, RDS, Lambda, S3, IAM, KMS, Route 53) and GCP (Cloud Run,
+                Cloud SQL, Cloud Armor, global load balancing), plus Azure,
+                with multi-region disaster recovery and cost optimization.
               </p>
             </div>
           </li>
@@ -131,8 +128,8 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Kubernetes Orchestration</h4>
               <p className="service-item-text">
-                Managing container workloads using Kubernetes including
-                deployments, services, autoscaling, namespaces,
+                Managing container workloads using Kubernetes and Istio including
+                mTLS, deployments, services, autoscaling, namespaces,
                 networking, Helm charts, and GitOps-driven delivery.
               </p>
             </div>
@@ -153,10 +150,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Infrastructure as Code</h4>
               <p className="service-item-text">
-                Automating infrastructure provisioning using Terraform
-                and configuration management with Ansible to build
-                reproducible environments and manage infrastructure
-                lifecycle through version-controlled code.
+                Reusable Terraform modules, HashiCorp Packer AMI pipelines
+                and Ansible, with PR checks (TFLint, Trivy, Conftest/OPA),
+                gated applies and daily drift detection.
               </p>
             </div>
           </li>
@@ -199,9 +195,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Monitoring & Observability</h4>
               <p className="service-item-text">
-                Implementing observability using Grafana dashboards,
-                Azure Monitor, Application Insights, and centralized
-                logging systems to track metrics, analyze logs,
+                Implementing observability using Prometheus, Grafana,
+                Loki, Kiali and Alertmanager, along with Azure Monitor
+                and Application Insights to track metrics, analyze logs,
                 detect anomalies, and enable proactive alerting.
               </p>
             </div>

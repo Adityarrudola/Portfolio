@@ -3,6 +3,34 @@ import React from "react";
 const projects = [
 
   {
+    title: "AIOps Observability Platform",
+    summary: "Self-hosted AIOps platform with ML anomaly detection, root-cause analysis, forecasting and automatic incidents over Prometheus, Loki and Grafana, plus a chaos lab.",
+    tech: ["aiops", "prometheus", "loki", "grafana", "machine-learning", "chaos-engineering"],
+    github: "https://github.com/Adityarrudola/aiops-observability-platform",
+  },
+
+  {
+    title: "Microservices Platform on Kubernetes",
+    summary: "Four FastAPI microservices on Kubernetes, each with its own PostgreSQL StatefulSet, Istio mTLS, Jenkins + Argo CD GitOps with Helm, and Prometheus/Grafana/Kiali with Slack alerts.",
+    tech: ["kubernetes", "istio", "argocd", "helm", "jenkins", "fastapi", "prometheus", "grafana"],
+    github: "https://github.com/Adityarrudola/microservices-platform-k8s-istio-argocd-helm",
+  },
+
+  {
+    title: "Jenkins CI/CD with Docker-in-Docker",
+    summary: "Containerized Jenkins CI/CD using Docker-in-Docker with Azure deployment (ACR + ACI), focused on CI isolation and end-to-end automation from build to production.",
+    tech: ["jenkins", "docker", "dind", "azure", "acr", "aci", "react"],
+    github: "https://github.com/Adityarrudola/reactapp-jenkins-cicd",
+  },
+
+  {
+    title: "3-Tier NotesVault on Kubernetes",
+    summary: "Full-stack 3-tier notes app on Kubernetes demonstrating containerization, service communication, ingress routing and persistent MongoDB storage.",
+    tech: ["kubernetes", "docker", "ingress", "mongodb", "3-tier"],
+    github: "https://github.com/Adityarrudola/3tier-k8s-notesvault",
+  },
+
+  {
     title: "Azure Hub-Spoke DevOps Infrastructure",
     summary: "Automated Hub–Spoke microservices architecture on Azure using Terraform, Jenkins, Ansible, and Docker with CI/CD pipelines and secure infrastructure provisioning.",
     tech: ["terraform", "azure", "jenkins", "ansible", "docker", "nginx", "microservices", "iac"],
@@ -154,17 +182,35 @@ export default function Portfolio() {
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
 
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    loading="lazy"
-                    style={{
+                  {project.image ? (
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      loading="lazy"
+                      style={{
+                        width: '100%',
+                        height: '100%',
+                        objectFit: 'cover', // Crops the image to fill the 16:9 box without stretching
+                        display: 'block'
+                      }}
+                    />
+                  ) : (
+                    <div style={{
                       width: '100%',
                       height: '100%',
-                      objectFit: 'cover', // Crops the image to fill the 16:9 box without stretching
-                      display: 'block'
-                    }}
-                  />
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      padding: '20px',
+                      textAlign: 'center',
+                      background: 'linear-gradient(135deg, #2b2b2c 0%, #1e1e1f 100%)',
+                      color: '#ffdb70',
+                      fontWeight: '600',
+                      fontSize: '1.1rem'
+                    }}>
+                      {project.title}
+                    </div>
+                  )}
                 </figure>
 
                 {/* 2. Project Content Section */}
