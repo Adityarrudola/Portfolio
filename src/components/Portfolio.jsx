@@ -4,6 +4,7 @@ const projects = [
 
   {
     title: "AIOps Observability Platform",
+    image: "/project-logo/aiops.svg",
     summary: "Self-hosted AIOps platform with ML anomaly detection, root-cause analysis, forecasting and automatic incidents over Prometheus, Loki and Grafana, plus a chaos lab.",
     tech: ["aiops", "prometheus", "loki", "grafana", "machine-learning", "chaos-engineering"],
     github: "https://github.com/Adityarrudola/aiops-observability-platform",
@@ -11,6 +12,7 @@ const projects = [
 
   {
     title: "Microservices Platform on Kubernetes",
+    image: "/project-logo/k8s-istio.svg",
     summary: "Four FastAPI microservices on Kubernetes, each with its own PostgreSQL StatefulSet, Istio mTLS, Jenkins + Argo CD GitOps with Helm, and Prometheus/Grafana/Kiali with Slack alerts.",
     tech: ["kubernetes", "istio", "argocd", "helm", "jenkins", "fastapi", "prometheus", "grafana"],
     github: "https://github.com/Adityarrudola/microservices-platform-k8s-istio-argocd-helm",
@@ -18,6 +20,7 @@ const projects = [
 
   {
     title: "Jenkins CI/CD with Docker-in-Docker",
+    image: "/project-logo/jenkins-dind.svg",
     summary: "Containerized Jenkins CI/CD using Docker-in-Docker with Azure deployment (ACR + ACI), focused on CI isolation and end-to-end automation from build to production.",
     tech: ["jenkins", "docker", "dind", "azure", "acr", "aci", "react"],
     github: "https://github.com/Adityarrudola/reactapp-jenkins-cicd",
@@ -25,6 +28,7 @@ const projects = [
 
   {
     title: "3-Tier NotesVault on Kubernetes",
+    image: "/project-logo/notesvault.svg",
     summary: "Full-stack 3-tier notes app on Kubernetes demonstrating containerization, service communication, ingress routing and persistent MongoDB storage.",
     tech: ["kubernetes", "docker", "ingress", "mongodb", "3-tier"],
     github: "https://github.com/Adityarrudola/3tier-k8s-notesvault",
@@ -76,70 +80,6 @@ const projects = [
     tech: ["aws", "react", "lambda", "api-gateway", "dynamodb", "s3", "ec2", "route53"],
     github: "https://github.com/Adityarrudola/Expora-VirtualTravelCompanion",
     image: "/project-logo/expora.png",
-  },
-
-  {
-    title: "Crystal Memory Game",
-    summary: "Dockerized browser-based memory game deployed using AWS Elastic Beanstalk demonstrating containerized application lifecycle.",
-    tech: ["docker", "nginx", "aws", "elastic-beanstalk", "javascript"],
-    github: "https://github.com/Adityarrudola/crystal-memory",
-    image: "/project-logo/crystal-memory.jpg",
-  },
-  
-  {
-    title: "End-to-End Encrypted Multimedia Platform",
-    summary: "Secure chat and multimedia sharing platform implementing encryption algorithms and secure communication protocols using Python.",
-    tech: ["python", "cryptography", "encryption", "secure-communication", "aes"],
-    github: "https://github.com/Adityarrudola/End-to-End-Encrypted-Multimedia-Platform",
-    image: "/project-logo/encrypted-chat.png",
-  },
-
-  {
-    title: "MERN Authentication System",
-    summary: "Full-stack MERN authentication system implementing JWT-based stateless authentication with secure login and protected API routes.",
-    tech: ["mongodb", "express", "react", "nodejs", "jwt", "authentication"],
-    github: "https://github.com/Adityarrudola/Mern-Auth-App",
-    image: "/project-logo/mern-auth.png",
-  },
-
-  {
-    title: "Library Management System",
-    summary: "Full-stack ASP.NET application for managing book inventory, user management and automated issue-return workflows.",
-    tech: ["asp.net", "c#", "ms-sql", "bootstrap", "javascript"],
-    github: "https://github.com/Adityarrudola/E-Library-Management-System",
-    image: "/project-logo/librarymng.png",
-  },
-
-  {
-    title: "TSP Algorithm Visualizer",
-    summary: "Interactive visualization tool for solving the Traveling Salesman Problem using multiple algorithms implemented in Python.",
-    tech: ["python", "algorithms", "streamlit", "numpy", "pandas", "matplotlib"],
-    github: "https://github.com/Adityarrudola/Travelling-Salesman-Simulator",
-    image: "/project-logo/tsp.png",
-  },
-
-  {
-    title: "Movie Discovery App",
-    summary: "Web application integrating the TMDB API to fetch and display real-time movie data using JavaScript.",
-    tech: ["javascript", "html", "css", "api"],
-    github: "https://github.com/Adityarrudola/Movie-App",
-    image: "/project-logo/movie.png",
-  },
-
-  {
-    title: "Mini JavaScript Games",
-    summary: "Collection of interactive browser games developed using HTML, CSS and JavaScript to explore frontend mechanics.",
-    tech: ["javascript", "html", "css"],
-    github: "https://github.com/Adityarrudola/Mini-Js-Games",
-    image: "/project-logo/minigames.png",
-  },
-
-  {
-    title: "Gym Website",
-    summary: "Responsive fitness website built using HTML, CSS and Font Awesome with modern layout design.",
-    tech: ["html", "css", "javascript", "responsive-design"],
-    github: "https://github.com/Adityarrudola/GYM-Website",
-    image: "/project-logo/gym.png",
   }
 
 ];
