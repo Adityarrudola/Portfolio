@@ -15,10 +15,10 @@ export default function About() {
       <section className="about-text">
 
         <p>
-          I am a DevOps Engineer at Quokka Labs, and I am finishing a Master's in
-          Computer Applications at Jaypee Institute of Information Technology. I
-          build cloud infrastructure on AWS and GCP that is secure, reproducible
-          and cheaper to run.
+          I am a DevOps Engineer with a Master's in Computer Applications from
+          Jaypee Institute of Information Technology. I build cloud
+          infrastructure on AWS and GCP that is secure, reproducible and
+          cheaper to run.
         </p>
 
         <p>
@@ -52,14 +52,14 @@ export default function About() {
         <div>
           <div className="head">aditya@devops</div>
           <div className="rule">-------------</div>
-          <div><span className="k">Role</span>: DevOps Engineer @ Quokka Labs</div>
-          <div><span className="k">Cloud</span>: AWS, GCP, Azure</div>
-          <div><span className="k">IaC</span>: Terraform, Packer, Ansible</div>
+          <div><span className="k">Role</span>: DevOps Engineer</div>
+          <div><span className="k">Cloud</span>: AWS, GCP</div>
+          <div><span className="k">IaC</span>: Terraform, HashiCorp Packer</div>
           <div><span className="k">CI/CD</span>: GitHub Actions, Jenkins, Cloud Build, Argo CD</div>
           <div><span className="k">Containers</span>: Docker, Kubernetes, Helm, Istio</div>
           <div><span className="k">Security</span>: Trivy, TFLint, Conftest (OPA)</div>
-          <div><span className="k">Observability</span>: Prometheus, Grafana, Loki</div>
-          <div><span className="k">Shell</span>: Linux, NGINX, Python, Node.js</div>
+          <div><span className="k">Observability</span>: Prometheus, Grafana</div>
+          <div><span className="k">Shell</span>: Linux, NGINX, Git, Python, Node.js, PostgreSQL</div>
         </div>
       </div>
 
@@ -85,10 +85,10 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Cloud Architecture</h4>
               <p className="service-item-text">
-                Designing cloud-native architectures on AWS (ECS Fargate,
-                EC2, RDS, Lambda, S3, IAM, KMS, Route 53) and GCP (Cloud Run,
-                Cloud SQL, Cloud Armor, global load balancing), plus Azure,
-                with multi-region disaster recovery and cost optimization.
+                Designing cloud-native systems on AWS (ECS Fargate, EC2, RDS,
+                Lambda, S3, KMS, Route 53) and GCP (Cloud Run, Cloud SQL,
+                Cloud Armor, global load balancing), with multi-region
+                disaster recovery and cost optimization.
               </p>
             </div>
           </li>
@@ -108,10 +108,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Linux & Networking</h4>
               <p className="service-item-text">
-                Working with Linux servers, SSH authentication,
-                system services, package management, and networking
-                fundamentals including DNS, ports, public/private
-                IPs, and cloud firewall configurations.
+                Running Linux servers and NGINX, and designing VPC networking:
+                subnets, routing, DNS, security groups, firewalls and load
+                balancers.
               </p>
             </div>
           </li>
@@ -131,10 +130,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Containerization</h4>
               <p className="service-item-text">
-                Packaging applications using Docker including image
-                creation, multi-stage builds, container networking,
-                container lifecycle management, and container log
-                inspection.
+                Building small, secure Docker images with multi-stage builds,
+                scanning them with Trivy, and promoting them by digest from
+                dev to staging to prod.
               </p>
             </div>
           </li>
@@ -154,9 +152,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Kubernetes Orchestration</h4>
               <p className="service-item-text">
-                Managing container workloads using Kubernetes and Istio including
-                mTLS, deployments, services, autoscaling, namespaces,
-                networking, Helm charts, and GitOps-driven delivery.
+                Running workloads on Kubernetes with Helm and Istio
+                (mTLS, traffic routing), StatefulSets for databases, and
+                GitOps delivery with Argo CD.
               </p>
             </div>
           </li>
@@ -176,9 +174,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Infrastructure as Code</h4>
               <p className="service-item-text">
-                Reusable Terraform modules, HashiCorp Packer AMI pipelines
-                and Ansible, with PR checks (TFLint, Trivy, Conftest/OPA),
-                gated applies and daily drift detection.
+                Reusable Terraform modules and HashiCorp Packer AMI pipelines,
+                with PR checks (TFLint, Trivy, Conftest/OPA), gated applies
+                and daily drift detection.
               </p>
             </div>
           </li>
@@ -198,10 +196,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">CI/CD Automation</h4>
               <p className="service-item-text">
-                Designing automated pipelines using Jenkins and GitHub
-                Actions for build automation, container image versioning,
-                secure secrets management, approval gates, and
-                automated deployment workflows.
+                Pipelines in GitHub Actions, Jenkins and Cloud Build that build,
+                scan and deploy on every merge, with approval gates and
+                secrets kept out of code.
               </p>
             </div>
           </li>
@@ -221,10 +218,9 @@ export default function About() {
             <div className="service-content-box">
               <h4 className="h4 service-item-title">Monitoring & Observability</h4>
               <p className="service-item-text">
-                Implementing observability using Prometheus, Grafana,
-                Loki, Kiali and Alertmanager, along with Azure Monitor
-                and Application Insights to track metrics, analyze logs,
-                detect anomalies, and enable proactive alerting.
+                Metrics and alerting with Prometheus, Grafana, Kiali
+                and Alertmanager, with Slack alerts for CPU, memory,
+                restarts and failures.
               </p>
             </div>
           </li>
@@ -242,12 +238,11 @@ export default function About() {
             </div>
 
             <div className="service-content-box">
-              <h4 className="h4 service-item-title">Backend & Cloud Security</h4>
+              <h4 className="h4 service-item-title">Cloud Security</h4>
               <p className="service-item-text">
-                Developing secure backend services using Node.js and
-                Express while implementing IAM policies, encryption,
-                authentication mechanisms, secrets management,
-                and secure data handling for cloud-native applications.
+                Least-privilege IAM, KMS encryption, Secrets Manager,
+                short-lived STS credentials, Cloud Armor and CloudTrail
+                auditing, following zero-trust principles.
               </p>
             </div>
           </li>

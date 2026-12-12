@@ -15,58 +15,6 @@ export default function Resume() {
         <ion-icon name="download-outline"></ion-icon>
       </a>
 
-      {/* Education & Certifications */}
-      <section className="timeline">
-        <div className="title-wrapper">
-          <div className="icon-box">
-            <ion-icon name="book-outline"></ion-icon>
-          </div>
-          <h3 className="h3">Education & Certifications</h3>
-        </div>
-
-        <ol className="timeline-list">
-          <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">
-              Jaypee Institute of Information Technology
-            </h4>
-            <p className="timeline-text">Masters in Computer Application</p>
-            <span>Aug 2024 — Aug 2026</span>
-            <p className="timeline-text">Noida, UP, India</p>
-          </li>
-
-          <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">
-              Institute of Innovation in Technology and Management
-            </h4>
-            <p className="timeline-text">Bachelors in Computer Application</p>
-            <span>Aug 2021 — Aug 2024</span>
-            <p className="timeline-text">Janakpuri, Delhi</p>
-          </li>
-
-          <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">
-              DAV Public School
-            </h4>
-            <span>Passed Out - 2021</span>
-            <p className="timeline-text">Dayanand Vihar, Delhi</p>
-          </li>
-
-          <li className="timeline-item">
-            <h4 className="h4 timeline-item-title">Certifications</h4>
-            <p className="timeline-text">
-              • AWS Certified Solutions Architect Associate
-              <br />
-              • The Ultimate DevOps Bootcamp
-              <br />
-              • Data Visualisation Using Power BI
-              <br />
-              • Beginner to Advanced C,C++
-            </p>
-          </li>
-
-        </ol>
-      </section>
-
       {/* Experience */}
       <section className="timeline">
         <div className="title-wrapper">
@@ -152,6 +100,36 @@ export default function Resume() {
         </ol>
       </section>
 
+      {/* Education */}
+      <section className="timeline">
+        <div className="title-wrapper">
+          <div className="icon-box">
+            <ion-icon name="book-outline"></ion-icon>
+          </div>
+          <h3 className="h3">Education</h3>
+        </div>
+
+        <ol className="timeline-list">
+          <li className="timeline-item">
+            <h4 className="h4 timeline-item-title">
+              Jaypee Institute of Information Technology
+            </h4>
+            <p className="timeline-text">Master of Computer Applications (MCA)</p>
+            <span>Aug 2024 — Aug 2026</span>
+            <p className="timeline-text">Noida, Uttar Pradesh</p>
+          </li>
+
+          <li className="timeline-item">
+            <h4 className="h4 timeline-item-title">
+              Institute of Innovation in Technology and Management
+            </h4>
+            <p className="timeline-text">Bachelor of Computer Applications (BCA)</p>
+            <span>Aug 2021 — Aug 2024</span>
+            <p className="timeline-text">Janakpuri, Delhi</p>
+          </li>
+
+        </ol>
+      </section>
     </article>
   );
 }

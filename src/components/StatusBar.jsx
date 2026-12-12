@@ -6,7 +6,7 @@ export default function StatusBar({ activePage }) {
     <footer className="status-bar">
       <span className="seg seg-mode">NORMAL</span>
       <span className="seg">~/{page}</span>
-      <span className="seg seg-green">● open to DevOps roles</span>
+      <span className="seg seg-green">● DevOps Engineer</span>
       <span className="spacer"></span>
       <span className="seg">Delhi NCR · IST</span>
       <span className="seg">AWS · GCP · K8s</span>

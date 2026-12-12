@@ -8,7 +8,14 @@ import Portfolio from "./components/Portfolio";
 import StatusBar from "./components/StatusBar";
 
 export default function App() {
-  const [activePage, setActivePage] = useState("about");
+  const pages = { about: "about", resume: "resume", projects: "portfolio", portfolio: "portfolio" };
+  const [activePage, setActivePageState] = useState(
+    () => pages[window.location.hash.slice(1)] || "about"
+  );
+  const setActivePage = (page) => {
+    setActivePageState(page);
+    window.history.replaceState(null, "", page === "about" ? " " : `#${page === "portfolio" ? "projects" : page}`);
+  };
 
   return (
     <main>
